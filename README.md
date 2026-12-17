@@ -1,194 +1,191 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1D4ED8,100:06B6D4&height=200&section=header&text=Jayraj%20Sanas&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlign=left&fontColor=FFFFFF" width="100%" alt="Header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:1D4ED8,100:06B6D4&height=220&section=header&text=Jayraj%20Sanas&fontSize=58&fontAlignY=38&fontColor=FFFFFF&animation=fadeIn&desc=I%20build%20things%20that%20think,%20scale,%20and%20ship.&descAlignY=58&descSize=18&descColor=CBD5E1" width="100%" alt="Jayraj Sanas"/>
 
-### Computer Engineering Student · Full-Stack Developer · AI Builder
+<a href="https://www.linkedin.com/in/jayraj-sanas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:jayrajsanas175@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://portfoliojayraj.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/jayraj175coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-Building reliable software, intelligent AI systems, and user-focused products.
+<br/><br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/jayraj-sanas">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:jayrajsanas175@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/jayraj175coder">
-    <img src="https://img.shields.io/badge/GitHub-Projects-334155?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=jayraj175coder&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Computer+Engineering+Student;Full-Stack+Engineer;AI+%26+RAG+Builder;Hackathon+Finalist;Turning+Ideas+into+Working+Products" alt="Typing introduction" />
 
 </div>
 
----
+## $ whoami
 
-## About Me
+```text
+> Mission: Build software that solves real problems, not demo problems.
+> Field of view: Full-stack systems, applied AI, and developer experience.
+> Currently: Shipping RAG applications, AI interview tools, and geospatial ML.
+> Superpower: Moving from 0 → working prototype faster than the meeting ends.
+```
 
-I'm a Computer Engineering student at **Shah & Anchor Kutchhi Engineering College, Mumbai**, focused on building practical software across full-stack development and AI engineering.
+I’m a Computer Engineering student at **Shah & Anchor Kutchhi Engineering College, Mumbai**. I like taking messy ideas across the entire stack—from product experience and APIs to models and deployment—and turning them into reliable, useful products.
 
-- 💼 Former Frontend Intern at Archstore Tech Solutions
-- 🤖 Building AI applications using LLMs, RAG, vector search, and AI APIs
-- 🌐 Experienced with React, React Native, Next.js, Node.js, and FastAPI
-- 🏆 StepsAI National Hackathon — **2nd Place**
-- 🌱 Interested in software engineering, backend systems, and open-source development
-- 🤝 Open to software engineering internships and collaborative projects
+- Previously **Frontend Intern @ Archstore Tech Solutions**
+- **National hackathon runner-up** at StepsAI
+- Open to **software engineering internships** and ambitious collaborations
+- Ask me about React, Next.js, Node.js, FastAPI, RAG, or shipping under pressure
 
-I enjoy solving real-world problems through clean architecture, thoughtful product design, and measurable engineering impact.
-
----
-
-## Technical Skills
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&perline=5"/>
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,reactnative,html,css,tailwind&perline=6"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql&perline=5"/>
-
-**AI & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&perline=5"/>
-
-</div>
-
-**AI Engineering:** Retrieval-Augmented Generation (RAG), LLMs, Sentence Transformers, MongoDB Atlas Vector Search, Gemini API.
-
----
-
-## Professional Experience
-
-### Frontend Intern · Archstore Tech Solutions
-*December 2024 – August 2025 · Mumbai, India*
-
-- Built and deployed a sales website from scratch within 24 hours for live dealer verification, serving **200+ dealers**.
-- Independently implemented OTP-based dealer verification, reducing manual verification time by **70%**.
-- Redesigned an admin platform, contributing to a **40% increase in user engagement**.
-- Developed two React Native store pages, achieving **3× faster load times**.
-- Applied TanStack Query and modern React hooks to improve application performance and maintainability.
-
----
-
-## Featured Projects
+## Featured Builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 HireSense AI
-**AI Interview Platform**
+### <a href="https://hire-sense-ai-sigma.vercel.app">HireSense AI</a>
 
-An AI-powered interview preparation system that generates personalized technical and behavioral questions and evaluates responses with structured feedback.
+**AI-powered interview coach** built for personalized mock interviews and practical career preparation.
 
-- Role-aware interview questions
-- LLM-powered answer evaluation
-- Personalized improvement insights
+- Resume-aware interview flows
+- AI-generated technical and behavioral questions
+- Structured response feedback and improvement areas
 
-`React.js` `Node.js` `AI / NLP`
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-8B5CF6?style=flat-square&logo=openai&logoColor=white" />
+</p>
 
-[Live Demo](https://hire-sense-ai-sigma.vercel.app/)
+<a href="https://hire-sense-ai-sigma.vercel.app"><strong>🚀 Live demo</strong></a> · <a href="https://github.com/jayraj175coder/HireSenseAi"><strong>Source</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Knowly AI
-**Multi-Tenant RAG Platform**
+### <a href="https://github.com/jayraj175coder/sonarx-marine-intelligence">SONARX</a>
 
-A document intelligence platform for querying uploaded PDFs through context-grounded AI responses.
+**AI-powered subsea intelligence** for detecting ghost nets, marine debris, and underwater hazards.
 
-- PDF ingestion and overlapping chunking
-- Vector search with MongoDB Atlas
-- JWT authentication and user isolation
-- Source-grounded answers with citations
+- YOLOv8 side-scan sonar detection
+- Acoustic shadow-based verification
+- ONNX Runtime inference pipeline
+- Geospatial hazard visualization
 
-`Python` `FastAPI` `MongoDB` `Gemini`
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=111827" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+</p>
+
+<a href="https://side-sonar.vercel.app"><strong>🚀 Live demo</strong></a> · <a href="https://github.com/jayraj175coder/sonarx-marine-intelligence"><strong>Source</strong></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📚 StudyNex
-**Virtual Group Study Platform**
+### <a href="https://github.com/jayraj175coder/route-wise">RouteWise</a>
 
-A collaborative learning platform built around real-time communication and dedicated study communities.
+**A risk-aware mobility decision engine** that compares journeys using cost, constraints, timing, and reliability signals.
 
-- WebSocket-based messaging
-- Image and file sharing
-- Dynamic study channels
-- Cloudinary media integration
+- SerpAPI-powered travel intelligence
+- Disruption and news-aware recommendations
+- Explainable route evaluation
 
-`Next.js` `Socket.io` `Node.js`
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SerpAPI-4285F4?style=flat-square&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-8B5CF6?style=flat-square&logo=openai&logoColor=white" />
+</p>
 
-[Frontend Repository](https://github.com/jayraj175coder/StudyNex-Frontend)
+<a href="https://route-wise-ig01.onrender.com/"><strong>🚀 Live demo</strong></a> · <a href="https://github.com/jayraj175coder/route-wise"><strong>Source</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛰️ SONARX
-**AI-Powered Subsea Intelligence**
+### <a href="https://study-nex.vercel.app">StudyNex</a>
 
-A computer vision platform for identifying marine debris, ghost nets, and underwater hazards from side-scan sonar imagery.
+**A virtual study space** built for focused collaboration across communities, conversations, and live learning sessions.
 
-- YOLOv8 object detection
-- Acoustic shadow verification
-- ONNX Runtime inference
-- Geospatial hazard visualization
+- Real-time chat and collaboration
+- Video meetings and screen sharing
+- Interactive whiteboards
+- AI-generated quizzes and analytics
 
-`Python` `YOLOv8` `FastAPI` `React`
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+</p>
 
-[Source Code](https://github.com/jayraj175coder/side_sonar_detection_ml) · [Live Demo](https://side-sonar.vercel.app/)
+<a href="https://study-nex.vercel.app"><strong>🚀 Live demo</strong></a> · <a href="https://github.com/jayraj175coder/StudyNex-Frontend"><strong>Source</strong></a>
 
 </td>
 </tr>
 </table>
 
----
-
-## Achievements & Community
-
-- 🥈 **StepsAI National Hackathon — 2nd Place:** Ranked among the top 2 in 100+ submissions.
-- 🌐 **GirlScript Summer of Code:** Contributed 15+ merged pull requests, including algorithmic improvements and bug fixes.
-- 🥉 **Bounty Hunters Hackathon, SAKEC — 4th Place:** Built and shipped a full-stack application during a 24-hour sprint.
-- ✍️ **Internshala Top 5 Content Creator:** Earned recognition twice for technical content reaching engineering students.
-
----
-
-## GitHub Analytics
+## Arsenal
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jayraj175coder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+### Languages & Core
+<img src="https://skillicons.dev/icons?i=python,java,cpp,javascript,typescript&perline=10" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayraj175coder&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages"/>
+### Frontend & Mobile
+<img src="https://skillicons.dev/icons?i=react,nextjs,reactnative,html,css,tailwind&perline=10" />
+
+### Backend & Data
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,docker&perline=10" />
+
+### Tools & Workflow
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&perline=10" />
 
 </div>
 
----
+**Applied AI:** RAG · LLM integration · Gemini API · Sentence Transformers · MongoDB Atlas Vector Search · Computer vision · ONNX
+
+## Impact > Activity
+
+### Frontend Intern · Archstore Tech Solutions
+`Dec 2024 – Aug 2025 · Mumbai`
+
+- Built and shipped a dealer sales website from scratch within **24 hours**, enabling verification for **200+ dealers**.
+- Implemented OTP-based verification and reduced manual verification effort by **70%**.
+- Redesigned an admin platform that contributed to a **40% increase in engagement**.
+- Built React Native store pages that improved load speed by **3×**.
+- Used TanStack Query and modern React patterns to improve maintainability and performance.
+
+## Proof of Work
+
+| Milestone | Result |
+|---|---|
+| 🥈 **StepsAI National Hackathon** | **Runner-up** among national submissions |
+| 🌐 **GirlScript Summer of Code** | **15+ merged pull requests** across open-source contributions |
+| 🥉 **Bounty Hunters Hackathon, SAKEC** | **4th place** after a 24-hour full-stack build |
+| ✍️ **Internshala** | **Top 5 content creator** recognition, earned twice |
+
+## GitHub Stats
 
 <div align="center">
 
-### Let's Build Something Meaningful
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jayraj175coder&show_icons=true&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayraj175coder&layout=compact&hide_border=true&title_color=38BDF8&text_color=CBD5E1&bg_color=0D1117&langs_count=8" alt="Top languages" />
 
-Interested in software engineering, AI, or open-source collaboration? Let's connect.
+<img src="https://streak-stats.demolab.com?user=jayraj175coder&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B" alt="GitHub streak" />
 
-<a href="https://www.linkedin.com/in/jayraj-sanas">LinkedIn</a> ·
-<a href="mailto:jayrajsanas175@gmail.com">Email</a> ·
-<a href="https://github.com/jayraj175coder">GitHub</a>
+<img src="https://komarev.com/ghpvc/?username=jayraj175coder&style=for-the-badge&color=0ea5e9&label=PROFILE+VISITS" alt="Profile views" />
+
+</div>
+
+## Let’s Build
+
+I’m looking for opportunities where engineering craft meets real-world impact—especially in **software engineering, applied AI, and product development**.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/jayraj-sanas"><strong>Connect on LinkedIn</strong></a>
+&nbsp;·&nbsp;
+<a href="mailto:jayrajsanas175@gmail.com"><strong>Start a conversation</strong></a>
+&nbsp;·&nbsp;
+<a href="https://portfoliojayraj.vercel.app"><strong>Explore my portfolio</strong></a>
 
 <br/><br/>
 
-<i>Engineering with purpose. Learning continuously. Building for impact.</i>
+**Good code is engineered. Great products are felt.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0B1220&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:020617&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
